@@ -1,0 +1,13 @@
+UPDATE bank."shell" SET
+		"result" = '{{update_form.fieldState.result.isVisible ? update_form.formData.result : update_form.sourceData.result}}',
+
+
+
+
+
+
+
+
+
+
+;

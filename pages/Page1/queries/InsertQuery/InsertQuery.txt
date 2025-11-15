@@ -1,0 +1,4 @@
+INSERT INTO bank."shell" (
+	"result")
+VALUES (
+	'{{insert_form.formData.result}}');
